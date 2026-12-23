@@ -1,7 +1,7 @@
 {
- "version": "1.1.1",
- "url": "Folio-Hub-Update-1.1.1.folioupdate",
- "notes": "New: the Hub reads Folio 3D's own update page, so new Folio 3D versions show up here the moment they are released.",
+ "version": "1.1.2",
+ "url": "Folio-Hub-Update-1.1.2.folioupdate",
+ "notes": "New: Folio Hub is at the top of the Updates list.",
  "minShell": 1,
- "sha256": "d86bd1875c45286a1da8dc79113b3fbb432c2911f1784458ce61bebae6ce555a"
+ "sha256": "b8d65a0c41670ab4545d7f15b98ebb1a40843fb2c79725e40168a461ad789337"
 }
