@@ -1,7 +1,7 @@
 {
- "version": "1.2.0",
- "url": "Folio-Hub-Update-1.2.0.folioupdate",
- "notes": "New: an update log inside the Updates window. It shows what changed in every version of Folio Hub, Video, 3D and REC, and can show only what's new or only what was fixed.",
+ "version": "1.2.1",
+ "url": "Folio-Hub-Update-1.2.1.folioupdate",
+ "notes": "New: the update log shows the date of every Folio Video version.",
  "minShell": 1,
- "sha256": "eb0b682c784e2013f26385adc9a6cfe7643491bc91048b477f01b1c24a561bc7"
+ "sha256": "2563599ebbbb79aee2dc611faa144f447158e31cf6348ed46b374b3bfaf725dd"
 }
