@@ -1,0 +1,7 @@
+{
+ "version": "1.1.0",
+ "url": "Folio-REC-Update-1.1.0.folioupdate",
+ "notes": "New: Auto zoom: the recording glides in to wherever you click, follows your pointer, stays while you type and eases back out. Turn it on in the Recording tab, or press Ctrl+Alt+Z to zoom by hand.\nNew: Show my clicks: a soft ring appears in the recording at every click.\nFixed: Windows and cameras you added never appeared.\nFixed: Older NVIDIA cards could be treated as having no encoder. Now only the unsupported option is turned off.\nFixed: Intel QuickSync now takes pictures straight from graphics memory the way FFmpeg supports it.\nFixed: The bitrate at the bottom showed 0 or jumped around.",
+ "minShell": 1,
+ "sha256": "159df4fb47716c7f4c97e32a144fac704ef76737f3ad05f509b63746b722225b"
+}

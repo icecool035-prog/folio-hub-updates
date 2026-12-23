@@ -1,0 +1,7 @@
+{
+ "version": "1.2.0",
+ "url": "Folio-3D-Update-1.2.0.folioupdate",
+ "notes": "New: updates install by themselves. Folio 3D gets each new version in the background and starts it the next time you open the app. Press Restart to update at the top to have it right away.\n\nNew: updates are locked. Only Folio 3D can open the update files, and the app's own files on your computer are locked too.\n\nNew: camera guides. View > Camera guides shows thirds, center lines, a safe area for text and the crop for vertical, square and 4:5 posts. They never appear in renders.\n\nInstalling an update from a file is gone, because it isn't needed any more.\n\nFixed:\n• Mirroring, lining up, spacing, dropping to the floor or moving an animated object to the cursor was undone as soon as the frame changed.\n• Closing Folio 3D in the first seconds after an update made it go back to the previous version.",
+ "minShell": 1,
+ "sha256": "2d3c33fcbfa39fa7f10e651be69595f17864a7fa9b43a0596e57dc337391436a"
+}
