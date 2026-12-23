@@ -1,7 +1,7 @@
 {
- "version": "1.2.1",
- "url": "Folio-Hub-Update-1.2.1.folioupdate",
- "notes": "New: the update log shows the date of every Folio Video version.",
+ "version": "1.2.2",
+ "url": "Folio-Hub-Update-1.2.2.folioupdate",
+ "notes": "New: the version of Folio Hub is shown at the top, next to its name.",
  "minShell": 1,
- "sha256": "2563599ebbbb79aee2dc611faa144f447158e31cf6348ed46b374b3bfaf725dd"
+ "sha256": "b567ec178612940a53f8fc11af9717808b788cf5cc79a600f587358b12c2327b"
 }
