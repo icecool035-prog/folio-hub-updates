@@ -1,7 +1,7 @@
 {
- "version": "1.1.3",
- "url": "Folio-Hub-Update-1.1.3.folioupdate",
- "notes": "New: choose white or black outlines for the app icons (Customize, Look, Icons, Outline).",
+ "version": "1.2.0",
+ "url": "Folio-Hub-Update-1.2.0.folioupdate",
+ "notes": "New: an update log inside the Updates window. It shows what changed in every version of Folio Hub, Video, 3D and REC, and can show only what's new or only what was fixed.",
  "minShell": 1,
- "sha256": "49279f5afb7c596aae46e2dd944904f42d649332c36fa367265e76c2e3300f50"
+ "sha256": "eb0b682c784e2013f26385adc9a6cfe7643491bc91048b477f01b1c24a561bc7"
 }
