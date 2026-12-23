@@ -1,7 +1,7 @@
 {
- "version": "1.5.1",
- "url": "Folio-REC-Update-1.5.1.folioupdate",
- "notes": "New: The record light of the startup animation now flies to the real record button.\nBetter: The startup animation is smooth. The app is built only once the logo stands still, instead of behind it while it moves.\nBetter: The window appears together with the animation, not empty first, and the logo stays in the middle.\nFixed: The finished logo flashed for a moment before the startup animation began.\nFixed: A large black F covered the logo on its way in.\nFixed: The startup animation could wait for the sound, or run ahead of it.",
+ "version": "1.5.2",
+ "url": "Folio-REC-Update-1.5.2.folioupdate",
+ "notes": "New: The Twitch setup checks the Client ID you paste, and tells you where to find the right one.\nFixed: The Twitch setup told you to use an http address, which Twitch refuses. It is https://localhost.\nFixed: Twitch could disconnect by itself when two parts of the app renewed the sign-in at the same moment.\nFixed: After saving a wrong Client ID, there was no way back to the setup from Connect.\nFixed: A short break in your internet ended the Twitch sign-in.",
  "minShell": 1,
- "sha256": "513073d0d2050914b635a8c666fde250b1f65c7dea5db22fe81d7b7252b0c612"
+ "sha256": "b967d3a18ea668e8e5f25694e14b56725673f30c3ebd79548a207703612a9cba"
 }
