@@ -1,7 +1,7 @@
 {
- "version": "1.3.0",
- "url": "Folio-Hub-Update-1.3.0.folioupdate",
- "notes": "New: Folio Design opens the Windows app instead of the web page, with the app's own icon.\nNew: the Update button and the update log cover Folio Design too.\nFixed: the red dot could disappear before you had opened the updated app, when another window covered the Hub.\nFixed: the red dot stayed for a couple of seconds after opening an app.",
+ "version": "1.3.1",
+ "url": "Folio-Hub-Update-1.3.1.folioupdate",
+ "notes": "New: each app shows the version it is on, in small text under its icon. Turn it off in Customize, Look, Icons, Versions.",
  "minShell": 1,
- "sha256": "661d1ea3a625e3728b0321645f6ffc30487a59193cb181869e6a72ccbe78a102"
+ "sha256": "8e397895dbd4d10112b3397f58e97c82efb68829b5b5e79c4872acb310d1b0e6"
 }
