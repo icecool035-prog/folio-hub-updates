@@ -1,7 +1,7 @@
 {
- "version": "1.3.4",
- "url": "Folio-Hub-Update-1.3.4.folioupdate",
- "notes": "Fixed:\n• Changes to an app's name, picture or address could be lost when you switched to another window and back, if one of your apps wasn't installed.\n• A waiting update disappeared from the Update button after a failed install or a moment without internet.\n• A failed update showed a technical message. Now it says what went wrong and what to do.\n• In the evening, new versions got tomorrow's date in the update log.\n• Escape could close two windows at once.\n• Choosing a tab with the keyboard lost your place.\n• When the Hub started next to the clock, it didn't come back maximized.",
+ "version": "1.3.5",
+ "url": "Folio-Hub-Update-1.3.5.folioupdate",
+ "notes": "Fixed:\n• With automatic updates on, the Hub kept putting back a version that an app had already rejected because it couldn't start.\n• An app you installed while the Hub was open didn't join the Hub's taskbar menu until the next start.\n• What's new closed by itself in the Updates window while other apps were still updating.\n• A program chosen by mistake couldn't be undone in the same window, and a website turned into a program couldn't be turned back.\n• Dropping a locked update file on the Hub was refused.\n• Holding down a number key could open an app more than once.",
  "minShell": 1,
- "sha256": "4ca5f22c7636fca58c82c53fb8b694009dc9c2a68ff33565fd52d515dba195b6"
+ "sha256": "29edb960ce9907a70e81a9458d8c9290bb29a363e12da316c36aa2431f2af9a6"
 }
