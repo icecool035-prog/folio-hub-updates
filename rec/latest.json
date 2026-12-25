@@ -1,7 +1,7 @@
 {
- "version": "1.6.4",
- "url": "Folio-REC-Update-1.6.4.folioupdate",
- "notes": "Better: The previews are much sharper. Your graphics card now makes the picture in exactly the size you see, in full color, so nothing is resized or blurred on the way to your screen. Both Studio screens too.\nBetter: The preview runs at 60 fps instead of 30. You can change that in Settings, Advanced.\nBetter: Sharper streams and recordings when they are smaller than your canvas, for example a 720p stream from a 1080p canvas.\nNew: Magnifier: press Z or the magnifying glass above the preview to see the real pixels under your mouse, twice as large.\nFixed: Moving the window to a screen with another scale left the preview soft until you resized the window.\nFixed: Small text and thin lines flickered in streams that were a little smaller than the canvas.\nBetter: Sharper pictures of your screens and windows when you add a source.",
+ "version": "1.6.5",
+ "url": "Folio-REC-Update-1.6.5.folioupdate",
+ "notes": "Better: The inspector button at the top is gone. The inspector comes when you select something and leaves when you don't.\nNew: Point at a source in the list and it lights up in the preview, so you can see which one it is.\nFixed: The inspector could stay hidden when you selected something, if it had been closed before or after using Bigger screens.\nFixed: A floating panel could end up outside the window, out of reach, when the window got smaller.\nFixed: Shortcuts to a tab did nothing you could see if you had moved the tabs to the bottom and closed that part.",
  "minShell": 1,
- "sha256": "b3cba03f1a5fd6a489ff72c4a71ddd68655e0fb6966d655a72b6d23cdbdab2c4"
+ "sha256": "302f7cde46fb67792038f770fe913602c855d1f98115ae2a015f9ac434758866"
 }
